@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1 id="cen">Student Data Collection Form</h1>
+    <p id="cen"><b>Please fill all the details carefully.</b> <i>All fields are mandatory.</i><u>Make sure information is correct.</u></p>
+    <hr>
+    <form>
+            <fieldset>
+     <legend>Personal information</legend>
+     <label>Full Name:</label>
+     <input type="text" placeholder="Enter your full name">
+     <br><br>
+     <label>Email:</label>
+     <input type="email" placeholder="Enter your email">
+     <br><br>
+     <label>Password:</label>
+     <input type="Enter password" placeholder="Enter your password">
+     <br><br>
+     <label>Age:</label>
+     <input type="number">
+     <br><br>
+     <label>Date of Birth:</label>
+     <input type="date">
+     <br><br>
+     <label>Upload Photo:</label>
+     <input type="file">
+
+    </fieldset>
+
+    <br>
+
+    <br>
+     <fieldset>
+     <legend><b>Academic Information</b></legend>
+     <p>Branch: <input type="radio" name="course" value="BCA">
+     <label>BCA</label>
+     <input type="radio" name="course" value="B.tech">
+     <label>B.tech</label></p>
+     
+     <p>Skills:  
+        <input type="checkbox" id="HTML" name="HTML" checked />
+    <label for="HTML">HTML</label>
+  
+    <input type="checkbox" id="CSS" name="CSS" />
+    <label for="CSS">CSS</label>
+    <input type="checkbox" id="Javascript" name="Javascript" checked />
+    <label for="Javascript">Javascript</label>
+  
+    <input type="checkbox" id="Python" name="Python" />
+    <label for="Python">Python</label>
+     </p>
+
+
+
+
+     <label>Select Year:</label>
+      <select  >
+        <option>--Select Year--</option>
+        <option>1st year</option>
+        <option>2nd year</option>
+        <option>3rd year</option>
+        <option>4rd year</option>
+
+      </select>
+     <br><br>
+     <label>Portfolio URL:</label>
+     <input type="url" placeholder="http://example.com">
+     <br><br>
+     <label>Study Time:</label>
+     <input type="time" placeholder="Enter your password">
+     <br><br>
+     <label> Preferred Week:</label>
+     <input type="week">
+     <br><br>
+     <label>Preferred Month:</label>
+     <input type="month">
+     <br><br>
+     </fieldset>
+     <fieldset>
+        <legend><b>Feedback Section</b></legend>
+        <lable>Rate your email knowledge (0-10):</lable>
+        <input type="range" min="0" max="10" >
+        <br><br>
+        <label>Write Your Feedback: <br></label>
+        <textarea name="Feedback" type="Feedback" placeholder="Write Your Feedback Here.... " rows="4" cols="40"></textarea>
+             <br><br><br><br>
+     <p><mark>Note:</mark>Range is between 0 to 10.</p>
+<br>
+     </fieldset>
+     <br>
+     <center>
+<input type="submit" value="sbmit form">
+<input type="reset" value="Reset form">
+
+     </center>
+    </form>
+<hr>
+<p><b>Thank you for registering!</b><i> We will contact you soon.</i></p>
+</body>
+</html>
